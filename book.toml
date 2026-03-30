@@ -1,0 +1,18 @@
+[book]
+authors = ["Dan Koe (整理：AI编辑团队)"]
+language = "zh"
+multilingual = false
+src = "src"
+title = "内容变现的艺术：Dan Koe一人公司完全指南"
+description = "基于Dan Koe 155个视频字幕内容整理，涵盖一人公司模型、内容创作、个人品牌、深度工作与AI时代变现的完整方法论"
+
+[output.html]
+theme = "navy"
+default-theme = "navy"
+git-repository-url = "https://github.com/syrangg813s7vi-web/dankoe-content-mastery"
+git-repository-icon = "fa-github"
+edit-url-template = "https://github.com/syrangg813s7vi-web/dankoe-content-mastery/edit/main/src/{path}"
+
+[output.html.fold]
+enable = true
+level = 1
