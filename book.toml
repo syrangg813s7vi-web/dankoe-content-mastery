@@ -8,8 +8,6 @@ description = "基于Dan Koe 155个视频字幕内容整理，涵盖一人公司
 [output.html]
 default-theme = "navy"
 git-repository-url = "https://github.com/syrangg813s7vi-web/dankoe-content-mastery"
-git-repository-icon = "fa-github"
-edit-url-template = "https://github.com/syrangg813s7vi-web/dankoe-content-mastery/edit/main/src/{path}"
 
 [output.html.fold]
 enable = true
